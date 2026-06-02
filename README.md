@@ -1,66 +1,89 @@
 🧠 Kaushalya
 
-“Where skills meet opportunity.”
+“Where skills meet opportunity… and unemployment fears lag behind.”
 
-Kaushalya is an intelligent job-matching system that understands your skills from your resume and connects you with the most relevant job opportunities in real time.
+Kaushalya is an AI-powered job-matching system that reads your resume, extracts your skills, and throws you into the job market like:
 
-Built as a personal AI project by me, with some serious cooking help from my side chef 🤝 — ChatGPT — this is an in-progress system focused on smarter, automated job discovery.
+“don’t worry bro, I got this 💀”
 
-⚡ What Kaushalya AI Does
-📄 Extracts skills from your resume (PDF parsing)
-🌐 Fetches real-time job listings via IndianAPI
-🧠 Matches jobs using AI-style skill similarity scoring
-🏆 Ranks and recommends the best opportunities for you
+Built as a personal project with heavy assistance from ChatGPT (aka my side-chef 🤝).
+
+⚡ What it does (no cap)
+📄 Reads your resume (PDF) like a recruiter on steroids
+🧠 Extracts your skills automatically
+🌐 Pulls real jobs from IndianAPI
+🔥 Matches you with jobs using skill-based scoring
+🏆 Ranks jobs so you don’t suffer scrolling LinkedIn at 2AM
+💀 Why this exists
+
+Because:
+
+LinkedIn = 90% reposts
+Job hunting = emotional damage
+ATS systems = gatekeeping NPCs
+
+So I built my own matchmaking system. Simple.
+
 🛠️ Tech Stack
-⚡ FastAPI — backend framework
-🐍 Python — core logic
-📑 PyPDF — resume parsing
-🌍 Requests — API integration layer
-✨ Key Features
-Smart resume → skill extraction engine
-Live job data integration
-AI-style job ranking system
-Personalized job recommendations
-Lightweight REST API architecture
-🚀 Getting Started
-1. Install dependencies
-pip install -r requirements.txt
-2. Run the backend server
-uvicorn backend.main:app --host 0.0.0.0 --port 8000
+⚡ FastAPI (because Flask felt too chill)
+🐍 Python (obviously)
+📑 PyPDF (resume extraction wizardry)
+🌍 Requests (job API goblin)
+🚀 How it works
+Upload Resume 📄
+   ↓
+Skill Extraction 🧠
+   ↓
+Fetch Jobs 🌐
+   ↓
+Match Like Tinder 💘
+   ↓
+Ranked Job List 🏆
 📡 API Endpoints
 📄 Upload Resume
+
 POST /upload
 
-Upload your resume PDF and extract skills automatically.
+Upload your PDF and get your skill personality unlocked.
 
 🔍 Get Job Matches
+
 GET /jobs/match
 
-Returns ranked job recommendations based on extracted skills.
+Returns jobs ranked by how “hireable” you are.
 
-🧠 How It Works
-Upload resume 📄
-System extracts technical + soft skills 🧠
-Fetches live job listings 🌐
-Compares skills with job requirements ⚡
-Ranks best matches 🏆
-🚧 Project Status
+🧪 Example Output
+{
+  "skill": ["linux", "aws", "bash"],
+  "jobs": [
+    {
+      "title": "Linux Engineer",
+      "score": 95,
+      "vibe": "you got this 💪"
+    }
+  ]
+}
+🚧 Status
 
-🟡 In active development (personal project)
+🟡 In progress (but already kinda dangerous)
 
-Planned upgrades:
-
-🤖 AI resume improvement suggestions
-📊 Skill gap analysis engine
-🔁 Auto job application system
-🧠 LLM-powered matching improvements
-📱 Frontend dashboard
+🔮 Coming soon (if I don’t get lazy)
+🤖 AI roast system for your resume
+📊 Skill gap analysis (“bro learn Kubernetes 💀”)
+⚡ Auto-apply bot (final boss mode)
+📱 Fancy dashboard so it looks like SaaS
 💡 Vision
 
-To build an AI career companion that doesn’t just find jobs —
-but helps you become job-ready automatically.
+Turn job hunting from:
+
+“I hate my life scrolling LinkedIn”
+
+to:
+
+“Jobs come to me now 😌”
 
 👨‍💻 Credits
+
 Built by: ResolvDotConf0106
-AI Assistance: ChatGPT 🤝
-Idea: Personal AI job automation system
+Co-pilot: 🤝 ChatGPT (paid internship, no salary yet)
+Mood: 💀 caffeine + ambition + bad decisions
